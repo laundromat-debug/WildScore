@@ -1,0 +1,47 @@
+/*setting the background for index.html AND some font*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 20px
+}
+/*styling the button to make that it looks good and is centered*/
+button {
+    background-color: #2e8b57;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+/*all of the text styling so its centared and all of its black*/
+h1 {
+    color: #000000;
+    text-align: center;
+}
+h2 {
+    color: #000000;
+    text-align: center;
+}
+p {
+    color: #000000;
+    text-align: center;
+    margin-top: 20px;
+}
+h3 {
+    color: #000000;
+    text-align: center;
+}
+/* really liked how i styled signup.html so i copied this style into index.css and keep all the text under the class mission-statement */
+.mission-statement {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: auto;
+            text-align: center;
+            max-height: 100%;
+}
